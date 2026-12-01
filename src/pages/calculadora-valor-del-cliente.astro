@@ -1,0 +1,103 @@
+---
+import Base from '../layouts/Base.astro';
+import Migas from '../components/Migas.astro';
+import Transicion from '../components/Transicion.astro';
+import { breadcrumbLd } from '../data/site';
+const path = '/calculadora-valor-del-cliente/';
+const migas = [{ name: 'Inicio', path: '/' }, { name: 'Calculadora del valor de un cliente', path }];
+const appLd = {
+  '@type': 'WebApplication',
+  name: 'Calculadora del valor de un cliente',
+  url: `https://fidelizaciondeclientes.com${path}`,
+  applicationCategory: 'BusinessApplication',
+  operatingSystem: 'Cualquiera con navegador',
+  inLanguage: 'es',
+  isAccessibleForFree: true,
+};
+---
+<Base
+  title="Calculadora del valor de un cliente (gratis)"
+  description="Calcula cuánto te deja un cliente con tu ticket promedio, sus visitas al mes y los meses que se queda, y cuánto más si vuelve una vez más al mes."
+  path={path}
+  ld={[breadcrumbLd(migas), appLd]}
+>
+  <Migas items={migas} />
+  <div class="lec-head">
+    <p class="kicker">Herramienta gratis · en tu moneda</p>
+    <h1>¿Cuánto vale un cliente que vuelve?</h1>
+  </div>
+
+  <form class="calc" id="calc" novalidate>
+    <div class="grid">
+      <label>Ticket <small>promedio</small>
+        <input id="t" type="number" inputmode="decimal" min="0" step="any" value="100" required>
+      </label>
+      <label>Visitas <small>al mes</small>
+        <input id="v" type="number" inputmode="decimal" min="0" step="any" value="2" required>
+      </label>
+      <label>Meses <small>que se queda</small>
+        <input id="m" type="number" inputmode="decimal" min="0" step="any" value="12" required>
+      </label>
+    </div>
+    <p class="calc-nota">Pon tus números en tu moneda. La cuenta se hace en tu navegador y no guardamos nada.</p>
+    <button class="btn btn-sec" type="submit">Calcular</button>
+    <div class="res" aria-live="polite">
+      <p>Un cliente te deja en total</p>
+      <p class="big" id="r-valor">2,400</p>
+      <p id="r-cuenta">100 × 2 visitas × 12 meses, en ventas.</p>
+      <p class="mas">Si vuelve <b>una vez más al mes</b>, te deja <b id="r-extra">1,200</b> más: <b id="r-nuevo">3,600</b> en total (<span id="r-pct">50</span>% más).</p>
+    </div>
+  </form>
+
+  <Transicion campaign="calculadora-valor-del-cliente" titulo="Esa visita de más no llega sola" id="transicion" oculto>
+    <p id="t-dato">Cada cliente que vuelve una vez más al mes te deja <b data-extra>1,200</b> más en ventas. Una tarjeta de sellos le da la razón para volver, pero en papel se pierde y no te dice quién dejó de venir.</p>
+  </Transicion>
+
+  <div class="prosa">
+    <h2>Qué te dice este número</h2>
+    <p>El valor de un cliente es lo que te deja en ventas durante todo el tiempo que te compra, no en una sola visita. Cuando lo ves así, cambia cómo lo atiendes: el cliente que hoy gasta poco en un café puede dejarte mucho más en un año si sigue viniendo.</p>
+    <p>La segunda cifra es la importante para fidelizar. Muestra cuánto crece ese valor si logras que tu cliente venga <b>una sola vez más al mes</b>, sin subir precios ni conseguir a nadie nuevo. Esa diferencia es el tamaño del premio que te puedes permitir y lo que está en juego si dejas que se vaya.</p>
+
+    <h2>Cómo sacar tus tres números</h2>
+    <ul>
+      <li><b>Ticket promedio:</b> suma lo que vendiste en una semana y divídelo entre el número de ventas de esa semana. Si tu caja o tu sistema de ventas te lo da, usa ese dato.</li>
+      <li><b>Visitas al mes:</b> piensa en un cliente frecuente típico, no en el que viene todos los días ni en el que vino una vez. Si no lo sabes, la <a href="/curso/3-cada-cuanto-vuelve/">lección 3</a> te enseña a medirlo con una libreta.</li>
+      <li><b>Meses que se queda:</b> cuánto tiempo sigue viniendo un cliente antes de dejar de aparecer. Si tu negocio es nuevo, usa una estimación prudente y vuelve a calcular en unos meses.</li>
+    </ul>
+
+    <h2>Un ejemplo de mostrador</h2>
+    <div class="ejemplo"><b>Ejemplo</b>Si en tu panadería el ticket promedio es 80 (en tu moneda), tu cliente viene 4 veces al mes y se queda 10 meses, te deja 80 × 4 × 10 = 3,200. Si vuelve una vez más al mes, son 80 × 5 × 10 = 4,000: 800 más por cada cliente.</div>
+    <div class="tabla">
+      <table>
+        <thead><tr><th scope="col">Cuenta de ejemplo</th><th scope="col">Hoy</th><th scope="col">Con 1 visita más al mes</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Visitas al mes</th><td>4</td><td>5</td></tr>
+          <tr><th scope="row">Ventas por cliente en 10 meses</th><td>3,200</td><td>4,000</td></tr>
+          <tr><th scope="row">Si son 50 clientes así</th><td>160,000</td><td>200,000</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Son cuentas de ejemplo: repítelas con tus números.</p>
+
+    <h2>Ventas no es ganancia</h2>
+    <p>La calculadora te da ventas. Para saber cuánto ganas de verdad, multiplica por tu margen: si de cada venta te queda una parte después de pagar insumos, esa parte es tu ganancia. Con ese dato decides cuánto puedes gastar en el premio sin perder dinero, como vemos en la <a href="/curso/4-el-premio-que-funciona/">lección 4: el premio que funciona</a>.</p>
+
+    <h2>Qué hacer con el resultado</h2>
+    <ol>
+      <li>Anota el valor de tu cliente en la hoja de trabajo de la <a href="/curso/1-que-es-fidelizar/">lección 1</a>.</li>
+      <li>Usa la diferencia de «una visita más» como techo para el costo del premio.</li>
+      <li>Arma tu programa con la <a href="/curso/5-programa-de-sellos-paso-a-paso/">lección 5: programa de sellos paso a paso</a>.</li>
+      <li>Vuelve a calcular en unos meses para ver si tus clientes vienen más seguido (lo vemos en la <a href="/curso/10-mide-si-funciona/">lección 10</a>).</li>
+    </ol>
+  </div>
+
+  <script is:inline>
+(function(){var f=document.getElementById('calc'),T=document.getElementById('transicion'),fm=new Intl.NumberFormat('es-MX',{maximumFractionDigits:2});
+function n(id){var x=parseFloat(String(document.getElementById(id).value).replace(',','.'));return isFinite(x)&&x>0?x:0}
+function s(id,v){document.getElementById(id).textContent=v}
+function calc(show){var t=n('t'),v=n('v'),m=n('m'),val=t*v*m,ex=t*m,nu=t*(v+1)*m;
+s('r-valor',fm.format(val));s('r-cuenta',fm.format(t)+' × '+fm.format(v)+' visitas × '+fm.format(m)+' meses, en ventas.');s('r-extra',fm.format(ex));s('r-nuevo',fm.format(nu));s('r-pct',v>0?fm.format(Math.round(100/v)):'—');
+T.querySelectorAll('[data-extra]').forEach(function(e){e.textContent=fm.format(ex)});if(show&&T.hidden){T.hidden=false}}
+f.addEventListener('input',function(){calc(true)});f.addEventListener('submit',function(e){e.preventDefault();calc(true)});calc(false)})();
+  </script>
+</Base>

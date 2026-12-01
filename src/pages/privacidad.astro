@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+import { CORREO, breadcrumbLd } from '../data/site';
+const migas = [{ name: 'Inicio', path: '/' }, { name: 'Privacidad', path: '/privacidad/' }];
+---
+<Base
+  title="Privacidad · Escuela de Fidelización"
+  description="Política de privacidad de la Escuela de Fidelización: la calculadora y tu avance viven en tu navegador y no guardamos tus datos."
+  path="/privacidad/"
+  ld={[breadcrumbLd(migas)]}
+>
+  <article class="prosa">
+    <h1>Política de privacidad</h1>
+    <p>Corta y clara. Última actualización: 1 de diciembre de 2026.</p>
+    <h2>No guardamos lo que escribes</h2>
+    <p>Los números que pones en la <a href="/calculadora-valor-del-cliente/">calculadora</a> se calculan en tu navegador. No se mandan a ningún servidor y no los guardamos. Lo mismo pasa con las casillas de tu avance en el <a href="/curso/">curso</a> y en las hojas de trabajo: viven solo en la página abierta y se borran al cerrarla o recargarla.</p>
+    <h2>Qué no hacemos</h2>
+    <ul>
+      <li>No pedimos registro ni correo para usar el curso.</li>
+      <li>No usamos cookies propias.</li>
+      <li>No vendemos ni compartimos datos personales.</li>
+    </ul>
+    <h2>Datos técnicos</h2>
+    <p>Como cualquier sitio web, el servidor que entrega estas páginas puede registrar datos técnicos de cada visita (dirección IP, navegador, página pedida) para funcionar y protegerse de abusos. Si más adelante sumamos una herramienta de medición de visitas, lo diremos aquí antes de activarla.</p>
+    <h2>Enlaces a otros sitios</h2>
+    <p>Algunas páginas enlazan a otros sitios, como el de la herramienta que recomendamos para llevar la tarjeta de lealtad al celular. Esos sitios tienen su propia política de privacidad.</p>
+    <h2>Contacto</h2>
+    <p>Para cualquier duda sobre privacidad, escríbenos a <a href={`mailto:${CORREO}`}>{CORREO}</a>. También puedes leer <a href="/sobre-nosotros/">quiénes somos</a>.</p>
+  </article>
+</Base>

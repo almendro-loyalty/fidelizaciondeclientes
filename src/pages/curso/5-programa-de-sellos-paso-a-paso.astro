@@ -1,0 +1,106 @@
+---
+import Leccion from '../../layouts/Leccion.astro';
+import { howToLd } from '../../data/site';
+const pasos = [
+  { name: 'Define tu meta', text: 'Escribe qué quieres lograr: que tus clientes frecuentes vengan más seguido o que los ocasionales se vuelvan frecuentes.' },
+  { name: 'Elige cuántos sellos', text: 'Usa la frecuencia de la lección 3 para que el premio llegue en un tiempo razonable.' },
+  { name: 'Elige el premio', text: 'Usa los tres filtros de la lección 4: que lo quieran, que lo puedas pagar y que se entienda en una frase.' },
+  { name: 'Escribe las reglas', text: 'Cuándo se sella, cuántos sellos por visita, si hay compra mínima y si la tarjeta vence.' },
+  { name: 'Prepara a tu equipo', text: 'Explica el programa, practica cómo ofrecerlo y decide quién sella.' },
+  { name: 'Lánzalo', text: 'Ofrece la tarjeta a cada cliente durante las primeras semanas, con el primer sello de regalo.' },
+  { name: 'Revisa a los 30 días', text: 'Cuenta cuántas tarjetas diste, cuántas tienen más de un sello y qué dicen tus clientes.' },
+];
+---
+<Leccion n={5} ld={[howToLd('Cómo armar un programa de sellos paso a paso', '/curso/5-programa-de-sellos-paso-a-paso/', pasos)]}>
+  <p>Hasta aquí has hecho el trabajo de fondo: sabes quién es tu cliente frecuente (<a href="/curso/2-conoce-a-tu-cliente-frecuente/">lección 2</a>), cada cuánto vuelve (<a href="/curso/3-cada-cuanto-vuelve/">lección 3</a>) y qué premio le vas a dar (<a href="/curso/4-el-premio-que-funciona/">lección 4</a>). Ahora lo juntamos todo en un programa de sellos que puedes lanzar esta misma semana.</p>
+  <p>De todas las estrategias de fidelización de clientes, el programa de sellos es la más sencilla de entender para tu cliente y de manejar para ti. Cada visita suma un sello; al completar la tarjeta, gana su premio. Si te preguntas cómo fidelizar clientes sin complicarte, empieza por aquí.</p>
+
+  <h2>Por qué empezar con sellos</h2>
+  <ul>
+    <li><b>Se entiende al instante.</b> No hay que hacer cuentas: el cliente ve cuánto le falta.</li>
+    <li><b>Premia la visita, no el gasto.</b> Lo que quieres es que vuelva, y eso es justo lo que cuenta cada sello.</li>
+    <li><b>Es fácil de operar.</b> Tu equipo solo tiene que sellar y entregar el premio.</li>
+    <li><b>Se mide fácil.</b> Cuántas tarjetas diste, cuántas se llenaron, cuánto tardaron.</li>
+  </ul>
+
+  <h2>Los 7 pasos</h2>
+
+  <h3>Paso 1. Define tu meta</h3>
+  <p>Escribe en una línea qué quieres lograr. Por ejemplo: «que mis clientes de la mañana vengan una vez más por semana» o «que la gente que viene los sábados también venga entre semana». Una meta clara te ayuda a decidir todo lo demás y a saber, en la <a href="/curso/10-mide-si-funciona/">lección 10</a>, si lo lograste.</p>
+
+  <h3>Paso 2. Elige cuántos sellos</h3>
+  <p>Usa tu frecuencia. Si tu cliente vuelve cada semana, una tarjeta de 8 sellos se completa en unos dos meses. Si vuelve cada dos o tres días, 10 sellos se completan en unas semanas. La regla: <b>que el premio llegue antes de que tu cliente se aburra</b>. En la lección 3 tienes una tabla para elegir.</p>
+
+  <h3>Paso 3. Elige el premio</h3>
+  <p>El que pasó tus tres filtros en la lección 4. Escribe tu frase: «Junta 8 sellos y te regalamos un lavado completo».</p>
+
+  <h3>Paso 4. Escribe las reglas</h3>
+  <p>Pocas y claras. Estas son las preguntas que tienes que contestar antes de lanzar:</p>
+  <div class="tabla">
+    <table>
+      <thead><tr><th scope="col">Regla</th><th scope="col">Opción sencilla para empezar</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">¿Cuándo se sella?</th><td>Un sello por visita con compra.</td></tr>
+        <tr><th scope="row">¿Hay compra mínima?</th><td>Solo si vendes cosas muy baratas; si no, no.</td></tr>
+        <tr><th scope="row">¿Más de un sello por visita?</th><td>No. Un sello por visita, aunque compre para varios.</td></tr>
+        <tr><th scope="row">¿La tarjeta vence?</th><td>Si pones vencimiento, que sea largo y esté escrito en la tarjeta.</td></tr>
+        <tr><th scope="row">¿Cuándo se canjea el premio?</th><td>En la visita siguiente a completar la tarjeta, cualquier día.</td></tr>
+        <tr><th scope="row">¿Qué pasa si la pierde?</th><td>Decide antes qué harás y aplícalo igual para todos.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Paso 5. Prepara a tu equipo</h3>
+  <p>Un programa de sellos vive o muere en el mostrador. Si quien cobra no ofrece la tarjeta o se le olvida sellar, el programa no existe. Antes de lanzar:</p>
+  <ul>
+    <li>Explícale a tu equipo para qué es el programa, no solo cómo funciona.</li>
+    <li>Practiquen la frase para ofrecerla: «¿Ya tienes tu tarjeta? Junta 10 sellos y el siguiente café va por nuestra cuenta».</li>
+    <li>Decidan quién sella y dónde se guarda el sello o el teléfono para sellar.</li>
+    <li>Acuerden qué hacer con los casos raros (tarjeta olvidada, cliente que pide dos sellos).</li>
+  </ul>
+
+  <h3>Paso 6. Lánzalo</h3>
+  <p>Durante las primeras semanas, ofrece la tarjeta a <b>todos</b> los clientes, no solo a los frecuentes. Pon un letrero junto a la caja con tu frase. Entrega cada tarjeta con el primer sello de regalo. Y cuando un cliente complete su primera tarjeta, celébralo en voz alta: los demás clientes lo ven y se animan.</p>
+  <div class="ejemplo"><b>Ejemplo de mostrador</b>Una cafetería lanza un lunes. Pone un letrero en la caja: «Junta 10 sellos y te regalamos un café». Durante dos semanas, quien cobra pregunta a cada cliente si ya tiene su tarjeta y la entrega con el primer sello puesto. Al final de cada día anota cuántas tarjetas entregó.</div>
+
+  <h3>Paso 7. Revisa a los 30 días</h3>
+  <p>Al mes, contesta tres preguntas: ¿cuántas tarjetas diste?, ¿cuántas tienen más de un sello? y ¿qué te han dicho tus clientes? Si casi nadie pasa del primer sello, algo falla: el premio no interesa, son demasiados sellos o tu equipo no está sellando. Ajusta una sola cosa a la vez y vuelve a revisar.</p>
+
+  <h2>Papel o digital: lo decides en la lección 7</h2>
+  <p>Todo lo anterior funciona igual con una tarjeta de lealtad de papel o con una digital en el celular de tu cliente. La diferencia está en cuánto trabajo te da, qué datos te deja y qué pasa cuando la tarjeta se pierde. Lo comparamos con calma en la <a href="/curso/7-papel-o-digital/">lección 7: papel o digital</a>.</p>
+
+  <h2>Los errores que más se repiten</h2>
+  <ul>
+    <li><b>Demasiados sellos.</b> Si el premio está a medio año, nadie llega.</li>
+    <li><b>Cambiar las reglas a medio camino.</b> Si subes los sellos a quien ya va a la mitad, pierdes su confianza.</li>
+    <li><b>No ofrecer la tarjeta.</b> Un letrero no basta: hay que ofrecerla de viva voz.</li>
+    <li><b>Lanzar y olvidarse.</b> Sin revisar a los 30 días no sabes si sirve.</li>
+    <li><b>Copiar el programa de otro negocio.</b> Lo que le sirve a la cafetería de enfrente no tiene por qué servirte a ti: usa tu frecuencia y tu premio.</li>
+  </ul>
+
+  <h2>Lo que te van a preguntar tus clientes</h2>
+  <p>Prepara la respuesta a estas preguntas antes de lanzar, para que todo tu equipo diga lo mismo:</p>
+  <ul>
+    <li>«¿Cuántos sellos necesito y qué me gano?» Contesta con tu frase de una línea.</li>
+    <li>«¿Se me vence?» Contesta con la regla que escribiste en el paso 4.</li>
+    <li>«¿Puedo usarla en otra sucursal?» Si tienes más de un local, decide antes si la tarjeta vale en todos.</li>
+    <li>«¿Me pueden sellar si vengo con un amigo?» Un sello por visita: dale a tu amigo su propia tarjeta.</li>
+  </ul>
+
+  <Fragment slot="hoja">
+    <p>Tu programa completo en una página. Llénala, imprímela y pégala junto a la caja para que todo tu equipo la vea.</p>
+    <ul class="tareas">
+      <li><label><input type="checkbox"> Escribí mi meta en una línea.</label></li>
+      <li><label><input type="checkbox"> Elegí cuántos sellos con mi frecuencia.</label></li>
+      <li><label><input type="checkbox"> Elegí el premio y escribí mi frase.</label></li>
+      <li><label><input type="checkbox"> Contesté las seis reglas.</label></li>
+      <li><label><input type="checkbox"> Expliqué el programa a mi equipo.</label></li>
+      <li><label><input type="checkbox"> Puse fecha de lanzamiento y de revisión a los 30 días.</label></li>
+    </ul>
+    <p class="campo">Meta:<span class="linea"></span></p>
+    <p class="campo">Sellos: ____ · Premio:<span class="linea"></span></p>
+    <p class="campo">Mi frase:<span class="linea"></span></p>
+    <p class="campo">Reglas (cuándo se sella, compra mínima, vencimiento, canje, tarjeta perdida):<span class="linea"></span><span class="linea"></span><span class="linea"></span></p>
+    <p class="campo">Fecha de lanzamiento: ________ · Fecha de revisión: ________<span class="linea"></span></p>
+  </Fragment>
+</Leccion>

@@ -1,0 +1,54 @@
+---
+import Base from '../../layouts/Base.astro';
+import Migas from '../../components/Migas.astro';
+import Mapa from '../../components/Mapa.astro';
+import { LECCIONES, leccionPath, breadcrumbLd } from '../../data/site';
+const migas = [{ name: 'Inicio', path: '/' }, { name: 'El curso', path: '/curso/' }];
+const aprendes: Record<number, string> = {
+  1: 'Qué significa fidelizar y la cuenta que te muestra por qué un cliente que vuelve te deja más que uno nuevo.',
+  2: 'Cómo reconocer a tus clientes frecuentes, qué compran y por qué te eligen.',
+  3: 'Cómo medir cada cuántos días vuelve tu cliente, con libreta o con lo que ya tienes.',
+  4: 'Cómo elegir un premio que tu cliente quiera y que tu negocio pueda pagar.',
+  5: 'Los 7 pasos para armar tu programa de sellos y lanzarlo en tu mostrador.',
+  6: 'Cómo usar cumpleaños y fechas especiales sin regalar de más.',
+  7: 'Qué te conviene: tarjeta de lealtad de papel o digital, comparadas punto por punto.',
+  8: 'Qué mensaje mandar, a quién y cuándo, con plantillas para copiar.',
+  9: 'Cómo pedir reseñas y recomendaciones sin incomodar a nadie.',
+  10: 'Las 5 cuentas para saber si tu programa funciona y qué cambiar si no.',
+};
+---
+<Base
+  title="Curso de fidelización de clientes: las 10 lecciones"
+  description="Índice del curso gratis de fidelización de clientes: 10 lecciones cortas con hoja de trabajo, de entender a tu cliente a medir tu programa."
+  path="/curso/"
+  ld={[breadcrumbLd(migas)]}
+>
+  <Migas items={migas} />
+  <section class="hero">
+    <div>
+      <p class="kicker">Índice del curso</p>
+      <h1>El curso completo, lección por lección</h1>
+      <p class="lead">Diez lecciones en orden. Si tienes prisa, empieza por la 1 y la 5: con esas dos ya puedes lanzar un programa sencillo esta semana. Las demás lo hacen mejor.</p>
+      <a class="btn" href={leccionPath(LECCIONES[0])}>Empieza la lección 1</a>
+    </div>
+    <Mapa titulo="Marca tu avance" />
+  </section>
+  <h2>Qué aprendes en cada lección</h2>
+  <ol class="lista-lec">
+    {LECCIONES.map((l) => (
+      <li class={l.n === 7 ? 't' : ''}>
+        <small>Lección {l.n} · {l.min} min · con hoja de trabajo</small>
+        <b><a href={leccionPath(l)}>{l.corto}</a></b>
+        <p>{aprendes[l.n]}</p>
+      </li>
+    ))}
+  </ol>
+  <div class="prosa">
+    <h2>Cómo sacarle provecho</h2>
+    <ul>
+      <li>Lee una lección al día y llena su hoja de trabajo antes de pasar a la siguiente.</li>
+      <li>Imprime las hojas y guárdalas juntas: al final tienes el plan completo de tu programa.</li>
+      <li>Antes de la lección 4, usa la <a href="/calculadora-valor-del-cliente/">calculadora del valor de un cliente</a>: te dice cuánto puedes invertir en un premio.</li>
+    </ul>
+  </div>
+</Base>

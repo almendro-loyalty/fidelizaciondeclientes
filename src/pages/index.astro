@@ -1,0 +1,87 @@
+---
+import Base from '../layouts/Base.astro';
+import Mapa from '../components/Mapa.astro';
+import Almendro from '../components/Almendro.astro';
+import { LECCIONES, leccionPath } from '../data/site';
+
+const faq = [
+  {
+    q: '¿Qué es la fidelización de clientes?',
+    a: 'Es todo lo que haces para que un cliente que ya te compró vuelva a comprarte, y lo haga más seguido. No es solo dar premios: es atenderlo bien, recordar lo que le gusta, darle una razón para regresar y no dejar que se te olvide.',
+  },
+  {
+    q: '¿Cuánto cuesta el curso?',
+    a: 'Nada. Las 10 lecciones, las hojas de trabajo y la calculadora son gratis y no piden registro ni correo.',
+  },
+  {
+    q: '¿Sirve para mi tipo de negocio?',
+    a: 'El curso está pensado para negocios de mostrador: cafeterías, panaderías, barberías, salones, restaurantes, tiendas de barrio y servicios donde el cliente vuelve. Los ejemplos son de mostrador para que los pases a tu caso.',
+  },
+  {
+    q: '¿Necesito comprar algo para hacer las lecciones?',
+    a: 'No. Con una libreta y un lápiz alcanza. En la lección 7 comparamos la tarjeta de lealtad de papel con la digital para que elijas con calma.',
+  },
+];
+const faqLd = {
+  '@type': 'FAQPage',
+  mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
+---
+<Base
+  title="Fidelización de clientes: curso gratis en 10 lecciones"
+  description="Aprende fidelización de clientes para tu negocio con un curso gratis de 10 lecciones cortas, con ejemplos de mostrador y hojas de trabajo imprimibles."
+  path="/"
+  ld={[faqLd]}
+  sticky
+>
+  <section class="hero">
+    <div>
+      <p class="kicker">Curso gratis · 10 lecciones cortas</p>
+      <h1>Fidelización de clientes, de cero a tu primer programa</h1>
+      <p class="lead">Para dueños de negocios pequeños. Te explico, paso a paso y con ejemplos de mostrador, cómo hacer que tus clientes vuelvan. Cada lección trae una hoja de trabajo para llenar con tus números.</p>
+      <a class="btn" href={leccionPath(LECCIONES[0])}>Empieza la lección 1</a>
+    </div>
+    <Mapa />
+  </section>
+
+  <div class="prosa">
+    <h2>¿Qué es la fidelización de clientes?</h2>
+    <p>Fidelizar es lograr que el cliente que ya entró una vez a tu negocio regrese, y que regrese más seguido. Parece obvio, pero casi todos los negocios pequeños dedican su energía a conseguir gente nueva y dejan que la que ya tienen se vaya sin darse cuenta.</p>
+    <p>La fidelización de clientes no es un truco ni un descuento. Es un sistema sencillo: saber quién vuelve, entender por qué, darle una buena razón para regresar y medir si funciona. Eso es justo lo que vas a armar en este curso, una lección a la vez.</p>
+  </div>
+
+  <h2>Cómo funciona el curso</h2>
+  <div class="tres">
+    <div><b>Lecciones cortas</b><p>Cada una se lee en unos 7 minutos. Puedes hacer una al día, entre cliente y cliente.</p></div>
+    <div><b>Hoja de trabajo</b><p>Al final de cada lección hay una hoja para imprimir y llenar con los números de tu negocio.</p></div>
+    <div><b>De lo simple a lo práctico</b><p>Empiezas entendiendo a tu cliente y terminas con un programa armado y una forma de medirlo.</p></div>
+  </div>
+
+  <h2>Las 10 lecciones</h2>
+  <ol class="lista-lec">
+    {LECCIONES.map((l) => (
+      <li class={l.n === 7 ? 't' : ''}>
+        <small>Lección {l.n} · {l.min} min</small>
+        <b><a href={leccionPath(l)}>{l.corto}</a></b>
+      </li>
+    ))}
+  </ol>
+  <p><a href="/curso/">Ver el índice del curso con lo que aprendes en cada lección</a></p>
+
+  <div class="prosa">
+    <h2>¿Cuánto vale un cliente que vuelve?</h2>
+    <p>Antes de empezar, haz una cuenta rápida: con tu ticket promedio, cuántas veces viene al mes y cuántos meses se queda, sabes cuánto te deja un cliente en total. Y cuánto ganas si vuelve una vez más al mes. La <a href="/calculadora-valor-del-cliente/">calculadora del valor de un cliente</a> lo hace por ti en segundos.</p>
+  </div>
+
+  <section class="faq" aria-labelledby="faq-h">
+    <h2 id="faq-h">Preguntas frecuentes</h2>
+    {faq.map((f) => (
+      <details>
+        <summary>{f.q}</summary>
+        <p>{f.a}</p>
+      </details>
+    ))}
+  </section>
+
+  <Almendro campaign="home" />
+</Base>

@@ -1,0 +1,24 @@
+# Escuela de Fidelización
+
+> Curso gratis en español de fidelización de clientes para negocios pequeños de mostrador: 10 lecciones cortas con ejemplos y una hoja de trabajo imprimible en cada una, más una calculadora del valor de un cliente que corre en el navegador.
+
+## Curso
+- [Portada del curso](https://fidelizaciondeclientes.com/)
+- [Índice de lecciones](https://fidelizaciondeclientes.com/curso/)
+- [Lección 1: Qué es fidelizar y por qué cuesta menos](https://fidelizaciondeclientes.com/curso/1-que-es-fidelizar/)
+- [Lección 2: Conoce a tu cliente frecuente](https://fidelizaciondeclientes.com/curso/2-conoce-a-tu-cliente-frecuente/)
+- [Lección 3: Cada cuánto vuelve (frecuencia)](https://fidelizaciondeclientes.com/curso/3-cada-cuanto-vuelve/)
+- [Lección 4: El premio que funciona](https://fidelizaciondeclientes.com/curso/4-el-premio-que-funciona/)
+- [Lección 5: Programa de sellos paso a paso](https://fidelizaciondeclientes.com/curso/5-programa-de-sellos-paso-a-paso/)
+- [Lección 6: Cumpleaños y fechas](https://fidelizaciondeclientes.com/curso/6-cumpleanos-y-fechas/)
+- [Lección 7: Elige tu herramienta: papel o digital](https://fidelizaciondeclientes.com/curso/7-papel-o-digital/): compara tarjeta de lealtad de papel y digital; recomendamos la tarjeta de lealtad digital Almendro.
+- [Lección 8: Mensajes que hacen volver](https://fidelizaciondeclientes.com/curso/8-mensajes-que-hacen-volver/)
+- [Lección 9: Reseñas y boca a boca](https://fidelizaciondeclientes.com/curso/9-resenas-y-boca-a-boca/)
+- [Lección 10: Mide si funciona](https://fidelizaciondeclientes.com/curso/10-mide-si-funciona/)
+
+## Herramienta
+- [Calculadora del valor de un cliente](https://fidelizaciondeclientes.com/calculadora-valor-del-cliente/): ticket promedio, visitas al mes y meses que se queda → valor del cliente y cuánto más deja si vuelve una vez más al mes. No guarda datos.
+
+## Otros
+- [Sobre nosotros](https://fidelizaciondeclientes.com/sobre-nosotros/)
+- [Privacidad](https://fidelizaciondeclientes.com/privacidad/)

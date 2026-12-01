@@ -1,0 +1,104 @@
+---
+import Leccion from '../../layouts/Leccion.astro';
+import { howToLd } from '../../data/site';
+const pasos = [
+  { name: 'Anota tu punto de partida', text: 'Antes de lanzar, registra tu frecuencia típica, tu ticket promedio y cuántos clientes frecuentes tienes.' },
+  { name: 'Cuenta tarjetas activas', text: 'Cada mes, cuenta cuántos clientes tienen al menos dos sellos.' },
+  { name: 'Cuenta premios canjeados', text: 'Cada mes, cuenta cuántas tarjetas se completaron y se canjearon.' },
+  { name: 'Vuelve a medir la frecuencia', text: 'Cada tres meses, mide de nuevo cada cuántos días vuelven tus clientes frecuentes.' },
+  { name: 'Calcula el costo del programa', text: 'Suma lo que te costaron los premios y la herramienta, y compáralo con lo que te dejaron las visitas extra.' },
+  { name: 'Ajusta una cosa a la vez', text: 'Si un número no se mueve, cambia una sola pieza del programa y vuelve a medir.' },
+];
+---
+<Leccion n={10} ld={[howToLd('Cómo medir si tu programa de fidelización funciona', '/curso/10-mide-si-funciona/', pasos)]}>
+  <p>Última lección. Ya tienes un programa armado: sabes quién es tu cliente, cada cuánto vuelve, qué premio le das, con qué herramienta, qué mensajes le mandas y cómo pedir que te recomiende. Falta lo que separa a un programa que funciona de uno que solo existe: <b>medirlo</b>.</p>
+  <p>Medir no es llenar reportes. Son cinco cuentas sencillas que te dicen si vas bien y qué cambiar si no.</p>
+
+  <h2>Antes de todo: tu punto de partida</h2>
+  <p>No puedes saber si mejoraste si no sabes de dónde saliste. Antes de lanzar tu programa (o lo antes posible, si ya lo lanzaste), anota tres números:</p>
+  <ul>
+    <li><b>Tu frecuencia típica:</b> cada cuántos días vuelve tu cliente frecuente (<a href="/curso/3-cada-cuanto-vuelve/">lección 3</a>).</li>
+    <li><b>Tu ticket promedio:</b> cuánto gasta en cada visita.</li>
+    <li><b>Cuántos clientes frecuentes tienes:</b> los que reconoces o los que tienes anotados (<a href="/curso/2-conoce-a-tu-cliente-frecuente/">lección 2</a>).</li>
+  </ul>
+  <p>Con los dos primeros, la <a href="/calculadora-valor-del-cliente/">calculadora del valor de un cliente</a> te da cuánto vale cada cliente hoy. Anótalo: es tu línea de salida.</p>
+
+  <h2>Las 5 cuentas</h2>
+  <div class="tabla">
+    <table>
+      <thead><tr><th scope="col">Cuenta</th><th scope="col">Cómo se saca</th><th scope="col">Cada cuánto</th><th scope="col">Qué te dice</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">1. Tarjetas activas</th><td>Clientes con 2 sellos o más</td><td>Cada mes</td><td>Si la gente usa el programa</td></tr>
+        <tr><th scope="row">2. Premios canjeados</th><td>Tarjetas completadas y canjeadas</td><td>Cada mes</td><td>Si el premio está al alcance</td></tr>
+        <tr><th scope="row">3. Frecuencia</th><td>Días entre visitas de tus frecuentes</td><td>Cada 3 meses</td><td>Si vienen más seguido</td></tr>
+        <tr><th scope="row">4. Clientes que se fueron</th><td>Frecuentes que llevan el doble de su frecuencia sin venir</td><td>Cada mes</td><td>A quién escribirle y si recuperas a alguno</td></tr>
+        <tr><th scope="row">5. Costo contra ganancia</th><td>Costo de premios y herramienta contra lo que dejaron las visitas extra</td><td>Cada 3 meses</td><td>Si el programa se paga solo</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Cómo leer cada cuenta</h2>
+  <h3>1. Tarjetas activas</h3>
+  <p>Si entregaste muchas tarjetas pero pocas tienen más de un sello, la gente recibió la tarjeta y se olvidó de ella. Revisa si tu equipo está sellando, si el premio interesa y si la tarjeta se queda en casa (el problema clásico del papel que vimos en la <a href="/curso/7-papel-o-digital/">lección 7</a>).</p>
+  <h3>2. Premios canjeados</h3>
+  <p>Que se canjeen premios es buena noticia: quiere decir que hubo clientes que volvieron todas las veces necesarias. Si pasan los meses y nadie llega al premio, probablemente pediste demasiados sellos. Revisa la tabla de la lección 3.</p>
+  <h3>3. Frecuencia</h3>
+  <p>Es la cuenta más importante. Si antes tu cliente típico volvía cada 10 días y ahora vuelve cada 8, tu programa está funcionando: viene más seguido sin que hayas bajado precios. Si la frecuencia no se mueve después de varios meses, el programa no está cambiando la costumbre de nadie.</p>
+  <h3>4. Clientes que se fueron</h3>
+  <p>Lleva la lista de frecuentes que dejaron de venir y anota a cuántos les escribiste y cuántos volvieron. Cada uno que recuperas es un cliente que ya conocías y que no tienes que volver a conquistar desde cero.</p>
+  <h3>5. Costo contra ganancia</h3>
+  <p>Suma lo que te costaron los premios entregados y lo que pagas por la herramienta, si usas una. Del otro lado, estima las visitas extra: si tus frecuentes vienen más seguido que en tu punto de partida, esas visitas de más multiplicadas por tu ticket y por tu margen son lo que te dejó el programa.</p>
+  <div class="ejemplo"><b>Cuenta de ejemplo</b>Un negocio con 40 clientes frecuentes logra que cada uno venga una vez más al mes. Con un ticket de 50 (en tu moneda), son 40 × 50 = 2,000 más en ventas al mes. Si de cada venta le queda la mitad, son 1,000 de ganancia. Si los premios y la herramienta le cuestan menos que eso, el programa se paga solo. Haz la cuenta con tus números.</div>
+
+  <h2>Qué cambiar si no funciona</h2>
+  <p>Cambia <b>una sola cosa a la vez</b> y espera al menos un mes antes de juzgar. Si cambias todo junto, no vas a saber qué funcionó.</p>
+  <div class="tabla">
+    <table>
+      <thead><tr><th scope="col">Si ves esto…</th><th scope="col">Prueba esto</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Pocas tarjetas entregadas</th><td>Ofrécela de viva voz a cada cliente; practica la frase con tu equipo.</td></tr>
+        <tr><th scope="row">Muchas tarjetas con un solo sello</th><td>Revisa el premio o regala el primer sello; recuérdalo al cobrar.</td></tr>
+        <tr><th scope="row">Nadie completa la tarjeta</th><td>Baja el número de sellos.</td></tr>
+        <tr><th scope="row">La frecuencia no cambia</th><td>Suma los mensajes de «casi llega» y «te extrañamos» (<a href="/curso/8-mensajes-que-hacen-volver/">lección 8</a>).</td></tr>
+        <tr><th scope="row">El premio cuesta demasiado</th><td>Cambia a un premio que te cueste menos a ti, anunciándolo con tiempo y respetando las tarjetas ya empezadas.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Si no tienes datos exactos</h2>
+  <p>No te detengas porque te falta un número. Al principio, una estimación honesta anotada siempre igual vale más que nada. Lo importante es que midas de la misma forma cada vez, para que la comparación sea justa. Si una cuenta te cuesta mucho sacarla a mano, quédate con las que sí puedes llevar y suma las demás cuando tengas una herramienta que te las dé.</p>
+
+  <h2>Tu calendario de revisión</h2>
+  <ul>
+    <li><b>Cada mes:</b> tarjetas activas, premios canjeados y clientes que se fueron. Diez minutos.</li>
+    <li><b>Cada tres meses:</b> frecuencia y costo contra ganancia. Media hora.</li>
+    <li><b>Cada año:</b> repasa todo el curso con tus hojas de trabajo y decide qué mejorar.</li>
+  </ul>
+
+  <h2>Terminaste el curso</h2>
+  <p>Si llenaste las diez hojas de trabajo, tienes en tus manos un programa de fidelización completo, pensado para tu negocio y con forma de saber si funciona. Imprime las hojas, guárdalas juntas y vuelve a ellas cada tres meses. Y si quieres repasar alguna lección, todas están en el <a href="/curso/">índice del curso</a>.</p>
+
+  <Fragment slot="hoja">
+    <p>Tu tablero de medición. Imprime varias copias y llena una cada mes.</p>
+    <ul class="tareas">
+      <li><label><input type="checkbox"> Anoté mi punto de partida (frecuencia, ticket, frecuentes).</label></li>
+      <li><label><input type="checkbox"> Conté tarjetas activas y premios canjeados del mes.</label></li>
+      <li><label><input type="checkbox"> Revisé quién se fue y a quién le escribí.</label></li>
+      <li><label><input type="checkbox"> Puse fecha para medir frecuencia y costo en 3 meses.</label></li>
+      <li><label><input type="checkbox"> Elegí una sola cosa para ajustar este mes.</label></li>
+    </ul>
+    <div class="tabla">
+      <table>
+        <thead><tr><th scope="col">Cuenta</th><th scope="col">Punto de partida</th><th scope="col">Este mes</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Tarjetas activas</th><td></td><td></td></tr>
+          <tr><th scope="row">Premios canjeados</th><td></td><td></td></tr>
+          <tr><th scope="row">Frecuencia (días)</th><td></td><td></td></tr>
+          <tr><th scope="row">Clientes que se fueron / recuperados</th><td></td><td></td></tr>
+          <tr><th scope="row">Costo del programa / ganancia extra</th><td></td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="campo">Lo que voy a ajustar este mes:<span class="linea"></span></p>
+  </Fragment>
+</Leccion>

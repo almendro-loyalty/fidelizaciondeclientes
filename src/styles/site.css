@@ -1,0 +1,161 @@
+@font-face{font-family:'Bitter';font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/bitter-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Karla';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/karla-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Karla';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/karla-latin-700-normal.woff2) format('woff2')}
+:root{--marino:#1b2a4a;--crema:#fbf7ef;--mostaza:#f2b134;--arena:#e7e1d3;--ocre:#8a5f0b;--gris:#5b6272;--blanco:#fff}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--crema);color:var(--marino);font:17px/1.6 'Karla',system-ui,sans-serif}
+h1,h2,h3{font-family:'Bitter',Georgia,serif;font-weight:800;line-height:1.15;margin:0 0 .5em;text-wrap:balance}
+h1{font-size:clamp(30px,8vw,46px)}
+h2{font-size:clamp(23px,5.6vw,30px);margin-top:1.6em}
+h3{font-size:20px;margin-top:1.4em}
+a{color:var(--marino);text-decoration-color:var(--mostaza);text-decoration-thickness:2px;text-underline-offset:3px}
+a:hover{color:var(--ocre)}
+img,svg{max-width:100%}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+:focus-visible{outline:3px solid var(--mostaza);outline-offset:2px}
+/* cabecera */
+.top{background:var(--marino);color:var(--crema);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 18px;padding:12px 18px}
+.brand{display:flex;align-items:center;gap:8px;color:var(--crema);text-decoration:none;font-family:'Bitter',Georgia,serif;font-weight:800;font-size:19px;line-height:1}
+.brand b{color:var(--mostaza);font-weight:800}
+.top nav{display:flex;gap:18px;font-weight:700;font-size:15px}
+.top nav a{color:var(--crema)}
+.top nav a:hover{color:var(--mostaza)}
+main{max-width:1060px;margin:0 auto;padding:0 18px 40px}
+/* botones */
+.btn{display:inline-block;background:var(--mostaza);color:var(--marino);font-weight:700;font-size:17px;padding:13px 20px;border-radius:8px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;line-height:1.3}
+.btn:hover{background:#f5c159;color:var(--marino)}
+.btn-sec{background:var(--marino);color:var(--crema)}
+.btn-sec:hover{background:#2a3d66;color:var(--crema)}
+.kicker{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--ocre);margin:0 0 10px}
+/* héroe de la home */
+.hero{display:grid;gap:24px;padding:28px 0 8px}
+.hero p.lead{font-size:18px;margin:0 0 18px}
+@media (min-width:860px){.hero{grid-template-columns:1fr 380px;gap:40px;padding-top:44px}}
+/* mapa de lecciones */
+.mapa{background:var(--blanco);border:2px solid var(--marino);border-radius:12px;padding:16px 16px 12px}
+.mapa-top{display:flex;justify-content:space-between;font-size:14px;font-weight:700;margin-bottom:8px}
+.barra{height:8px;background:var(--arena);border-radius:4px;overflow:hidden}
+.barra i{display:block;height:100%;background:var(--mostaza);border-radius:4px;transform-origin:left;transform:scaleX(0);transition:transform .3s ease}
+.mapa ol{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:4px}
+.mapa li{display:flex;align-items:center;gap:10px;font-size:15px;min-height:40px}
+.mapa li a{text-decoration:none;flex:1}
+.mapa li a:hover{text-decoration:underline}
+.mapa li.aqui a{font-weight:700}
+.chk{position:relative;flex:none;width:32px;height:32px;cursor:pointer}
+.chk input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+.chk span{display:flex;width:28px;height:28px;margin:2px;border-radius:50%;border:2px solid #c9c2b2;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:var(--gris)}
+.chk input:checked+span{background:var(--marino);border-color:var(--marino);color:transparent;position:relative}
+.chk input:checked+span::after{content:'✓';position:absolute;color:#fff;font-size:14px}
+.chk input:focus-visible+span{outline:3px solid var(--mostaza);outline-offset:2px}
+.mapa li.aqui .chk span{border-color:var(--mostaza);color:var(--marino)}
+.mapa-nota{font-size:13px;color:var(--gris);margin:10px 0 0}
+/* lecciones del índice */
+.lista-lec{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+@media (min-width:700px){.lista-lec{grid-template-columns:1fr 1fr}}
+.lista-lec li{background:var(--blanco);border:1px solid var(--arena);border-left:6px solid var(--mostaza);border-radius:10px;padding:14px 16px}
+.lista-lec li.t{border-left-color:var(--marino)}
+.lista-lec b{font-family:'Bitter',Georgia,serif;font-size:18px;display:block}
+.lista-lec small{color:var(--gris);font-size:14px}
+.lista-lec p{margin:6px 0 0;font-size:15px}
+/* prosa */
+.prosa{max-width:700px}
+.prosa p,.prosa li{max-width:68ch}
+.prosa ul,.prosa ol{padding-left:22px}
+.prosa li{margin:4px 0}
+.ejemplo{background:var(--blanco);border-left:5px solid var(--mostaza);border-radius:0 10px 10px 0;padding:12px 16px;margin:18px 0}
+.ejemplo b:first-child{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--ocre)}
+.tabla{overflow-x:auto;margin:16px 0}
+table{border-collapse:collapse;width:100%;font-size:15px;background:var(--blanco)}
+th,td{border:1px solid var(--arena);padding:8px 10px;text-align:left;vertical-align:top}
+thead th{background:var(--marino);color:var(--crema);font-weight:700}
+/* lección */
+.migas ol{list-style:none;display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:16px 0 0;font-size:14px;color:var(--gris)}
+.migas li+li::before{content:'›';margin-right:6px}
+.lec-head{padding:16px 0 4px;max-width:760px}
+.pos{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700;max-width:360px}
+.pos .barra{flex:1}
+.pos .barra i{transform:none}
+.hoja{background:var(--blanco);border:2px dashed var(--marino);border-radius:12px;padding:18px 18px 14px;margin:32px 0;max-width:760px}
+.hoja h2{margin-top:0}
+.hoja-marca{font-size:13px;font-weight:700;color:var(--ocre);margin:0 0 4px}
+.tareas{list-style:none;padding:0;margin:0 0 14px}
+.tareas li{margin:6px 0}
+.tareas label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+.tareas input{width:20px;height:20px;margin-top:3px;flex:none;accent-color:var(--marino)}
+.campo{margin:14px 0 0;font-weight:700}
+.linea{display:block;border-bottom:1.5px solid #9aa0ad;height:30px}
+.hoja-pie{margin-top:16px;display:grid;gap:10px}
+.sigue{display:grid;gap:10px;margin:28px 0 10px;max-width:760px}
+@media (min-width:600px){.sigue{grid-template-columns:1fr 1fr}}
+.sigue a{display:block;background:var(--blanco);border:1px solid var(--arena);border-radius:10px;padding:12px 14px;text-decoration:none;font-weight:700}
+.sigue a.sig{text-align:right;background:var(--marino);color:var(--crema)}
+.sigue small{display:block;font-weight:400;font-size:13px;color:inherit;opacity:.8}
+.volver{font-size:15px}
+/* calculadora */
+.calc{background:var(--blanco);border:2px solid var(--marino);border-radius:12px;padding:14px;margin:8px 0 20px;max-width:760px}
+.calc label{display:flex;flex-direction:column;justify-content:flex-end;font-weight:700;margin:0 0 12px;font-size:15px}
+.calc input{display:block;width:100%;font:inherit;font-size:18px;padding:8px 10px;border:2px solid #c9c2b2;border-radius:8px;margin-top:4px;background:var(--crema);color:var(--marino)}
+.calc input:focus{border-color:var(--marino);outline:none}
+.calc small{font-weight:400;color:var(--gris)}
+.calc .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0 10px}
+.calc label small{display:block;font-size:13px}
+.calc-nota{font-size:13px;color:var(--gris);margin:0 0 10px}
+.calc .btn{padding:10px 18px;font-size:16px;margin-bottom:12px}
+.res{background:var(--marino);color:var(--crema);border-radius:10px;padding:14px 16px;margin-top:6px}
+.res p{margin:0}
+.res .big{font-family:'Bitter',Georgia,serif;font-weight:800;font-size:32px;line-height:1.1;color:var(--mostaza);margin:2px 0 8px}
+.res .mas{border-top:1px solid #3a4b70;padding-top:10px;margin-top:10px}
+.res .mas b{color:var(--mostaza)}
+.chip{display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:#fff6e0;border:1.5px solid var(--mostaza);border-radius:999px;padding:6px 6px 6px 14px;font-size:15px;font-weight:700;margin:12px 0 0;max-width:100%}
+.chip button{font:inherit;font-size:14px;border:0;background:var(--marino);color:var(--crema);border-radius:999px;padding:6px 12px;cursor:pointer}
+/* Almendro */
+.alm{background:var(--marino);color:var(--crema);border-radius:14px;padding:22px 20px;margin:36px 0 10px;max-width:760px}
+.alm h2{margin-top:0;color:var(--crema)}
+.alm h2::first-line{color:var(--crema)}
+.alm ul{list-style:none;padding:0;margin:14px 0}
+.alm li{margin:6px 0;font-weight:700}
+.alm .contra{font-size:15px;background:rgba(255,255,255,.08);border-radius:8px;padding:10px 12px}
+.alm a.btn{margin-top:4px}
+.trans{background:#fff6e0;border:2px solid var(--mostaza);border-radius:14px;padding:20px 18px;margin:28px 0;max-width:760px}
+.trans h2{margin-top:0}
+.trans ul{list-style:none;padding:0;margin:0 0 12px}
+.trans li{margin:6px 0}
+.trans .malo li{color:#7a2e1d}
+.trans .bueno li{font-weight:700}
+.trans-cols{display:grid;gap:4px}
+@media (min-width:640px){.trans-cols{grid-template-columns:1fr 1fr;gap:20px}}
+.trans .nota{font-size:14px;margin:8px 0 0;color:var(--gris)}
+/* home */
+.faq details{background:var(--blanco);border:1px solid var(--arena);border-radius:10px;padding:12px 14px;margin:8px 0;max-width:760px}
+.faq summary{font-weight:700;cursor:pointer}
+.tres{display:grid;gap:14px;margin:14px 0}
+@media (min-width:760px){.tres{grid-template-columns:repeat(3,1fr)}}
+.tres div{background:var(--blanco);border-radius:10px;border:1px solid var(--arena);padding:14px 16px}
+.tres b{font-family:'Bitter',Georgia,serif;font-size:18px;display:block;margin-bottom:4px}
+.tres p{margin:0;font-size:15px}
+/* pie */
+.pie{background:var(--marino);color:var(--crema);padding:22px 18px 26px;font-size:15px}
+.pie nav{display:flex;flex-wrap:wrap;gap:8px 20px;font-weight:700}
+.pie a{color:var(--crema)}
+.pie p{margin:10px 0 0;opacity:.85}
+.pie::after{content:'Un proyecto de Almendro Labs';display:block;margin-top:10px;font-size:13px;color:var(--mostaza)}
+.propiedad::after{content:'Escuela de Fidelización es un proyecto de Almendro Labs.'}
+/* barra fija móvil */
+.sticky{display:none}
+@media (max-width:767px){
+  .has-sticky .sticky{display:flex;position:fixed;left:0;right:0;bottom:0;height:52px;align-items:center;justify-content:center;background:var(--marino);color:var(--crema);font-weight:700;font-size:15px;text-decoration:none;border-top:3px solid var(--mostaza);z-index:5}
+  .has-sticky{padding-bottom:52px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+/* impresión: solo la hoja de trabajo */
+@media print{
+  @page{margin:14mm}
+  body{background:#fff;font-size:12pt}
+  .top,.pie,.sticky,.skip,.migas,.lec-head,.prosa,.sigue,.volver,.alm,.trans,.hoja-pie,[data-noprint]{display:none!important}
+  main{padding:0;max-width:none}
+  .hoja{border:0;padding:0;margin:0;max-width:none}
+  .linea{height:34px;border-bottom-color:#555}
+  .tareas input{accent-color:#000}
+  body:not(:has(.hoja)) .top{display:flex!important}
+}

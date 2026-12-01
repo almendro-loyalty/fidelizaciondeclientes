@@ -1,0 +1,18 @@
+---
+import { LECCIONES, leccionPath } from '../data/site';
+interface Props { titulo?: string; actual?: number }
+const { titulo = 'Tu avance', actual = 0 } = Astro.props;
+---
+<div class="mapa" data-mapa>
+  <div class="mapa-top"><span>{titulo}</span><span data-cuenta>0 de 10</span></div>
+  <div class="barra" aria-hidden="true"><i data-barra></i></div>
+  <ol>
+    {LECCIONES.map((l) => (
+      <li class={l.n === actual ? 'aqui' : ''}>
+        <label class="chk"><input type="checkbox" aria-label={`Marcar la lección ${l.n} como leída`}><span>{l.n}</span></label>
+        <a href={leccionPath(l)}>{l.corto}</a>
+      </li>
+    ))}
+  </ol>
+  <p class="mapa-nota">Marca las lecciones que ya leíste. Tu avance vive solo en esta página: no lo guardamos.</p>
+</div>

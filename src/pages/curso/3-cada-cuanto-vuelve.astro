@@ -1,0 +1,91 @@
+---
+import Leccion from '../../layouts/Leccion.astro';
+import { howToLd } from '../../data/site';
+const pasos = [
+  { name: 'Elige a 10 clientes frecuentes', text: 'Toma de tu hoja de la lección 2 a diez clientes que reconoces bien.' },
+  { name: 'Anota cada visita durante un mes', text: 'Cada vez que venga uno de ellos, apunta la fecha junto a su nombre.' },
+  { name: 'Calcula los días entre visitas', text: 'Para cada cliente, resta las fechas de visitas seguidas y saca el promedio.' },
+  { name: 'Saca la frecuencia típica', text: 'Ordena los promedios de menor a mayor y quédate con el del medio.' },
+  { name: 'Úsala para decidir', text: 'Con la frecuencia eliges cuántos sellos pedir y cuándo mandar un mensaje a quien no vuelve.' },
+];
+---
+<Leccion n={3} ld={[howToLd('Cómo medir cada cuánto vuelve tu cliente', '/curso/3-cada-cuanto-vuelve/', pasos)]}>
+  <p>Ya sabes quién es tu cliente frecuente y qué compra (si no, repasa la <a href="/curso/2-conoce-a-tu-cliente-frecuente/">lección 2</a>). Ahora vamos con un número que casi ningún negocio pequeño conoce y que lo decide casi todo: <b>cada cuántos días vuelve tu cliente</b>. A eso se le llama frecuencia.</p>
+  <p>Con la frecuencia vas a poder decidir cuántos sellos poner en tu tarjeta, cuánto tarda alguien en ganar el premio y en qué momento un cliente «ya se tardó» y conviene escribirle. Sin ese número, todo eso es adivinar.</p>
+
+  <h2>Qué es la frecuencia y por qué importa</h2>
+  <p>La frecuencia es el tiempo que pasa entre una visita y la siguiente. Un cliente de cafetería puede volver cada dos o tres días. Uno de barbería, cada tres o cuatro semanas. Uno de un taller, cada varios meses. Ninguna frecuencia es mejor que otra: depende de lo que vendes.</p>
+  <p>Lo que importa es conocer <b>la tuya</b>, por tres razones:</p>
+  <ul>
+    <li><b>Para el programa de sellos:</b> si tu cliente viene cada semana y pides 20 sellos, va a tardar casi medio año en ganar algo. Se va a aburrir antes.</li>
+    <li><b>Para detectar a quien se está yendo:</b> si alguien que venía cada semana lleva un mes sin aparecer, algo pasó. Sin conocer su frecuencia, no te das cuenta.</li>
+    <li><b>Para medir:</b> si tu programa funciona, la frecuencia baja (vienen más seguido). Es la forma más directa de saberlo, como vemos en la <a href="/curso/10-mide-si-funciona/">lección 10</a>.</li>
+  </ul>
+
+  <h2>Cómo medirla con una libreta, paso a paso</h2>
+  <ol>
+    <li><b>Elige a 10 clientes frecuentes.</b> Toma los de tu hoja de la lección 2. No necesitas a todos tus clientes: diez bien elegidos te dan una buena idea.</li>
+    <li><b>Anota cada visita durante un mes.</b> Cada vez que venga uno de ellos, escribe la fecha junto a su nombre. Si tienes equipo, deja la libreta junto a la caja y explícales qué anotar.</li>
+    <li><b>Calcula los días entre visitas.</b> Para cada cliente, cuenta los días entre una visita y la siguiente, y saca el promedio.</li>
+    <li><b>Saca la frecuencia típica.</b> Ordena los diez promedios de menor a mayor y quédate con el del medio. Ese número representa mejor a tu cliente que un promedio general, porque no lo mueve un cliente que viene todos los días.</li>
+    <li><b>Úsala para decidir.</b> Con ese número eliges cuántos sellos pedir y cuándo escribirle a quien no vuelve.</li>
+  </ol>
+  <div class="ejemplo"><b>Ejemplo de mostrador</b>Una barbería anota a diez clientes durante dos meses. Don Luis vino el día 2, el 23 y el 44: vuelve cada 21 días. Otro cliente vuelve cada 14, otro cada 30. Al ordenar los diez promedios, el del medio es 21 días. La barbería ya sabe que su cliente típico vuelve cada tres semanas.</div>
+  <p>Si tu negocio tiene una frecuencia larga, como un cliente que vuelve cada mes o más, mide durante más tiempo: dos o tres meses. Si ya tienes un registro de ventas con el nombre del cliente, puedes sacar las fechas de ahí y ahorrarte la libreta.</p>
+
+  <h2>Qué hacer con tu frecuencia</h2>
+  <p>Esta tabla te da un punto de partida. No son datos de ningún estudio: son cuentas para que el premio llegue en un tiempo razonable.</p>
+  <div class="tabla">
+    <table>
+      <thead><tr><th scope="col">Tu cliente vuelve cada…</th><th scope="col">Sellos para empezar</th><th scope="col">Gana el premio en…</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">2 a 3 días</th><td>10</td><td>unas 3 a 4 semanas</td></tr>
+        <tr><th scope="row">1 semana</th><td>8</td><td>unos 2 meses</td></tr>
+        <tr><th scope="row">2 semanas</th><td>6</td><td>unos 3 meses</td></tr>
+        <tr><th scope="row">3 a 4 semanas</th><td>5 o 6</td><td>unos 4 a 5 meses</td></tr>
+        <tr><th scope="row">Más de 1 mes</th><td>4 o 5</td><td>según tu caso; piensa en un premio por visita</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>La idea de fondo es sencilla: <b>el premio tiene que sentirse alcanzable</b>. Si tu cliente siente que nunca va a llegar, la tarjeta se queda olvidada en un cajón. Lo trabajamos a fondo en la <a href="/curso/5-programa-de-sellos-paso-a-paso/">lección 5</a>.</p>
+
+  <h2>La señal de alarma: el cliente que se tarda</h2>
+  <p>Con la frecuencia tienes, además, una alarma. Si tu cliente típico vuelve cada 7 días y uno de tus frecuentes lleva 21 sin venir, ya pasó el triple de su tiempo normal. Puede que se haya mudado, que haya tenido una mala experiencia o que simplemente se le haya olvidado.</p>
+  <p>Una regla práctica: <b>cuando un cliente lleva el doble de su frecuencia sin venir, es momento de escribirle</b>. No con una promoción agresiva, sino con un mensaje sencillo que le recuerde que lo extrañas. Cómo escribirlo lo vemos en la <a href="/curso/8-mensajes-que-hacen-volver/">lección 8</a>.</p>
+
+  <h2>Errores comunes al medir</h2>
+  <ul>
+    <li><b>Medir solo en un mes raro.</b> Si mides en vacaciones o en temporada alta, el número sale distorsionado. Mide en un mes normal o tómalo en cuenta.</li>
+    <li><b>Contar a todos los clientes.</b> Los de paso solo vinieron una vez y no tienen frecuencia. Mide a los que ya vuelven.</li>
+    <li><b>Medir una vez y olvidarte.</b> Vuelve a medir cada pocos meses. Si tu programa funciona, el número tiene que bajar.</li>
+    <li><b>Confiar en la memoria.</b> «Creo que viene cada semana» casi nunca coincide con lo que dice la libreta.</li>
+  </ul>
+
+  <h2>Frecuencia y ticket: los dos números que mandan</h2>
+  <p>La frecuencia trabaja junto con el ticket promedio, lo que gasta en cada visita. Un cliente que viene seguido y gasta poco puede dejarte lo mismo que uno que viene poco y gasta mucho. La <a href="/calculadora-valor-del-cliente/">calculadora del valor de un cliente</a> junta los dos números y te muestra cuánto ganas si tu cliente vuelve una vez más al mes. Haz la cuenta con la frecuencia que acabas de medir.</p>
+
+  <Fragment slot="hoja">
+    <p>Anota las fechas de visita de 10 clientes frecuentes durante un mes (o más, si tu negocio tiene visitas espaciadas).</p>
+    <ul class="tareas">
+      <li><label><input type="checkbox"> Elegí a 10 clientes frecuentes.</label></li>
+      <li><label><input type="checkbox"> Anoté sus visitas durante al menos un mes.</label></li>
+      <li><label><input type="checkbox"> Calculé los días entre visitas de cada uno.</label></li>
+      <li><label><input type="checkbox"> Saqué la frecuencia típica (el valor del medio).</label></li>
+      <li><label><input type="checkbox"> Definí mi señal de alarma (el doble de la frecuencia).</label></li>
+    </ul>
+    <div class="tabla">
+      <table>
+        <thead><tr><th scope="col">Cliente</th><th scope="col">Fechas de visita</th><th scope="col">Días entre visitas (promedio)</th></tr></thead>
+        <tbody>
+          <tr><td>&nbsp;</td><td></td><td></td></tr>
+          <tr><td>&nbsp;</td><td></td><td></td></tr>
+          <tr><td>&nbsp;</td><td></td><td></td></tr>
+          <tr><td>&nbsp;</td><td></td><td></td></tr>
+          <tr><td>&nbsp;</td><td></td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="campo">Mi cliente típico vuelve cada ____ días.<span class="linea"></span></p>
+    <p class="campo">Le escribo si pasan más de ____ días sin venir.<span class="linea"></span></p>
+  </Fragment>
+</Leccion>

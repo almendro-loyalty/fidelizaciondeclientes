@@ -1,0 +1,48 @@
+---
+import Base from './Base.astro';
+import Migas from '../components/Migas.astro';
+import { LECCIONES, leccionPath, breadcrumbLd } from '../data/site';
+interface Props { n: number; ld?: object[]; sticky?: boolean }
+const { n, ld = [], sticky = false } = Astro.props;
+const l = LECCIONES[n - 1];
+const prev = LECCIONES[n - 2];
+const next = LECCIONES[n];
+const path = leccionPath(l);
+const migas = [
+  { name: 'Inicio', path: '/' },
+  { name: 'El curso', path: '/curso/' },
+  { name: `Lección ${n}`, path },
+];
+---
+<Base title={l.title} description={l.description} path={path} ld={[breadcrumbLd(migas), ...ld]} sticky={sticky}>
+  <article class="leccion">
+    <Migas items={migas} />
+    <header class="lec-head">
+      <p class="kicker">Lección {n} de 10 · {l.min} min de lectura</p>
+      <h1>{l.h1}</h1>
+      <div class="pos" aria-label={`Vas en la lección ${n} de 10`}>
+        <div class="barra"><i style={`width:${n * 10}%`}></i></div>
+        <span>{n} de 10</span>
+      </div>
+    </header>
+    <div class="prosa">
+      <slot />
+    </div>
+    <section class="hoja" data-hoja aria-labelledby="hoja-h">
+      <p class="hoja-marca">Escuela de Fidelización · Hoja de trabajo</p>
+      <h2 id="hoja-h">Hoja de trabajo · Lección {n}</h2>
+      <slot name="hoja" />
+      <div class="hoja-pie">
+        <div class="mapa-top"><span>Tu hoja</span><span data-cuenta></span></div>
+        <div class="barra" aria-hidden="true"><i data-barra></i></div>
+        <button type="button" class="btn btn-sec" data-imprimir>Imprimir esta hoja</button>
+      </div>
+    </section>
+    <nav class="sigue" aria-label="Lecciones">
+      {prev ? <a href={leccionPath(prev)}><small>← Lección {prev.n}</small>{prev.corto}</a> : <a href="/curso/"><small>← El curso</small>Todas las lecciones</a>}
+      {next ? <a class="sig" href={leccionPath(next)}><small>Lección {next.n} →</small>{next.corto}</a> : <a class="sig" href="/calculadora-valor-del-cliente/"><small>Extra →</small>Calcula cuánto vale tu cliente</a>}
+    </nav>
+    <slot name="despues" />
+    <p class="volver"><a href="/curso/">Ver todas las lecciones</a> · <a href="/calculadora-valor-del-cliente/">Calculadora del valor de un cliente</a></p>
+  </article>
+</Base>
