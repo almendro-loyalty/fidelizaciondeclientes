@@ -49,7 +49,7 @@ const appLd = {
     </div>
   </form>
 
-  <Transicion campaign="calculadora-valor-del-cliente" titulo="Esa visita de más no llega sola" id="transicion" oculto>
+  <Transicion titulo="Esa visita de más no llega sola" id="transicion" oculto>
     <p id="t-dato">Cada cliente que vuelve una vez más al mes te deja <b data-extra>1,200</b> más en ventas. Una tarjeta de sellos le da la razón para volver, pero en papel se pierde y no te dice quién dejó de venir.</p>
   </Transicion>
 
@@ -97,7 +97,7 @@ function n(id){var x=parseFloat(String(document.getElementById(id).value).replac
 function s(id,v){document.getElementById(id).textContent=v}
 function calc(show){var t=n('t'),v=n('v'),m=n('m'),val=t*v*m,ex=t*m,nu=t*(v+1)*m;
 s('r-valor',fm.format(val));s('r-cuenta',fm.format(t)+' × '+fm.format(v)+(v==1?' visita × ':' visitas × ')+fm.format(m)+(m==1?' mes, en ventas.':' meses, en ventas.'));s('r-extra',fm.format(ex));s('r-nuevo',fm.format(nu));s('r-pct',v>0?fm.format(Math.round(100/v)):'—');
-T.querySelectorAll('[data-extra]').forEach(function(e){e.textContent=fm.format(ex)});if(show&&T.hidden){T.hidden=false}}
+T.querySelectorAll('[data-extra]').forEach(function(e){e.textContent=fm.format(ex)});if(show&&T.hidden){T.hidden=false}if(show)document.dispatchEvent(new CustomEvent('alm:resultado'))}
 f.addEventListener('input',function(){calc(true)});f.addEventListener('submit',function(e){e.preventDefault();calc(true)});calc(false)})();
   </script>
 </Base>

@@ -1,7 +1,6 @@
 ---
 import { almendroUrl } from '../data/site';
-interface Props { campaign: string }
-const { campaign } = Astro.props;
+
 ---
 <section class="alm" id="almendro" aria-labelledby="alm-h">
   <h2 id="alm-h">La mejor tarjeta de lealtad digital: Almendro</h2>
@@ -12,5 +11,5 @@ const { campaign } = Astro.props;
     <li>✓ Menos de $1 al día. Pruébala 7 días gratis, sin tarjeta de crédito.</li>
   </ul>
   <p class="contra">Lo que no tiene: no da puntos ni cashback, no tiene programa de referidos y la prueba gratis dura 7 días.</p>
-  <a class="btn" href={almendroUrl(campaign)} rel="sponsored noopener">Prueba Almendro 7 días gratis →</a>
+  <a class="btn" href={almendroUrl('bloque', Astro.url.pathname)} rel="sponsored noopener">Prueba Almendro 7 días gratis →</a>
 </section>

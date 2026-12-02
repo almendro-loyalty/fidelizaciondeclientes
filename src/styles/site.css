@@ -29,9 +29,15 @@ main{max-width:1060px;margin:0 auto;padding:0 18px 40px}
 .btn-sec:hover{background:#2a3d66;color:var(--crema)}
 .kicker{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--ocre);margin:0 0 10px}
 /* héroe de la home */
-.hero{display:grid;gap:24px;padding:28px 0 8px}
+.hero{display:grid;gap:16px;padding:20px 0 8px;grid-template-areas:"a" "c" "b"}
+.h-a{grid-area:a}.h-b{grid-area:b}.h-c{grid-area:c}
 .hero p.lead{font-size:18px;margin:0 0 18px}
-@media (min-width:860px){.hero{grid-template-columns:1fr 380px;gap:40px;padding-top:44px}}
+.hero .frase{font-size:19px;line-height:1.4;margin:0 0 16px}
+.hero h1{margin-bottom:.3em}
+.pasos-l{font-size:15px;line-height:1.45;margin:0 0 10px}
+.pasos-l span{white-space:nowrap}
+.pasos-l b{display:inline-block;min-width:22px;text-align:center;background:var(--marino);color:var(--crema);border-radius:4px;margin-right:2px}
+@media (min-width:860px){.hero{grid-template-columns:1fr 380px;grid-template-areas:"a c" "b c";gap:0 40px;padding-top:44px}.h-a{align-self:end}.h-b{align-self:start;margin-top:18px}}
 /* mapa de lecciones */
 .mapa{background:var(--blanco);border:2px solid var(--marino);border-radius:12px;padding:16px 16px 12px}
 .mapa-top{display:flex;justify-content:space-between;font-size:14px;font-weight:700;margin-bottom:8px}
@@ -144,7 +150,8 @@ thead th{background:var(--marino);color:var(--crema);font-weight:700}
 /* barra fija móvil */
 .sticky{display:none}
 @media (max-width:767px){
-  .has-sticky .sticky{display:flex;position:fixed;left:0;right:0;bottom:0;height:52px;align-items:center;justify-content:center;background:var(--marino);color:var(--crema);font-weight:700;font-size:15px;text-decoration:none;border-top:3px solid var(--mostaza);z-index:5}
+  .has-sticky .sticky{display:flex;position:fixed;left:0;right:0;bottom:0;height:52px;align-items:center;justify-content:center;background:var(--marino);color:var(--crema);font-weight:700;font-size:15px;text-decoration:none;border-top:3px solid var(--mostaza);z-index:5;transform:translateY(110%);opacity:0;visibility:hidden;transition:transform .25s ease,opacity .25s ease,visibility 0s linear .25s}
+  .has-sticky .sticky.on{transform:none;opacity:1;visibility:visible;transition:transform .25s ease,opacity .25s ease}
   .has-sticky{padding-bottom:52px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}

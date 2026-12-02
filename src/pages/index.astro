@@ -35,13 +35,19 @@ const faqLd = {
   sticky
 >
   <section class="hero">
-    <div>
+    <div class="h-a">
       <p class="kicker">Curso gratis · 10 lecciones cortas</p>
       <h1>Fidelización de clientes, de cero a tu primer programa</h1>
-      <p class="lead">Para dueños de negocios pequeños. Te explico, paso a paso y con ejemplos de mostrador, cómo hacer que tus clientes vuelvan. Cada lección trae una hoja de trabajo para llenar con tus números.</p>
-      <a class="btn" href={leccionPath(LECCIONES[0])}>Empieza la lección 1</a>
+      <p class="frase">Diez lecciones cortas para que tus clientes vuelvan, gratis.</p>
+      <a class="btn btn-heroe" href={leccionPath(LECCIONES[0])}>Empieza la lección 1</a>
     </div>
-    <Mapa />
+    <div class="h-c">
+      <p class="pasos-l"><span><b>1</b> Lee una lección ·</span> <span><b>2</b> Llena tu hoja ·</span> <span><b>3</b> Marca tu avance</span></p>
+      <Mapa />
+    </div>
+    <div class="h-b">
+      <p class="lead">Para dueños de negocios pequeños. Te explico, paso a paso y con ejemplos de mostrador, cómo hacer que tus clientes vuelvan. Cada lección trae una hoja de trabajo para llenar con tus números.</p>
+    </div>
   </section>
 
   <div class="prosa">
@@ -83,5 +89,5 @@ const faqLd = {
     ))}
   </section>
 
-  <Almendro campaign="home" />
+  <Almendro />
 </Base>
