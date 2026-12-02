@@ -3,13 +3,11 @@ import { almendroUrl } from '../data/site';
 
 ---
 <section class="alm" id="almendro" aria-labelledby="alm-h">
-  <h2 id="alm-h">La mejor tarjeta de lealtad digital: Almendro</h2>
-  <p>Si quieres que tus clientes vuelvan, la tarjeta de sellos tiene que vivir en su celular. La que recomendamos es la tarjeta de lealtad digital Almendro: tu cliente la guarda en Apple Wallet o Google Wallet sin descargar ninguna app, tú sellas con un toque y le mandas una notificación cuando quieres que vuelva.</p>
-  <ul>
-    <li>✓ La creas en 47 segundos y lleva tu logo y tu premio.</li>
-    <li>✓ Más de 1,000 negocios en 14 países de América ya la usan.</li>
-    <li>✓ Menos de $1 al día. Pruébala 7 días gratis, sin tarjeta de crédito.</li>
-  </ul>
-  <p class="contra">Lo que no tiene: no da puntos ni cashback, no tiene programa de referidos y la prueba gratis dura 7 días.</p>
-  <a class="btn" href={almendroUrl('bloque', Astro.url.pathname)} rel="sponsored noopener">Prueba Almendro 7 días gratis →</a>
+  <h2 id="alm-h">La herramienta de la lección práctica: Almendro</h2>
+  <figure class="alm-foto">
+    <img src="/images/bloque-800.webp" srcset="/images/bloque-480.webp 480w, /images/bloque-800.webp 800w" sizes="(min-width: 760px) 300px, min(320px, calc(100vw - 80px))" width="800" height="800" alt="Un cliente muestra su tarjeta de sellos digital en el celular y el dueño de la tienda de barrio la señala en el mostrador" loading="lazy" decoding="async" />
+  </figure>
+  <p>Para aplicar lo que aprendiste, recomendamos la tarjeta de lealtad digital Almendro: tus sellos viven en el celular de tu cliente y la usan +1,000 negocios en 14 países de América. Si te trabas en algún paso, te responde una persona en menos de 30 minutos.</p>
+  <p class="contra">Para que lo sepas antes de empezar: no tiene programa de referidos ni da cashback.</p>
+  <a class="btn" href={almendroUrl('bloque', Astro.url.pathname)} rel="sponsored noopener">Haz la práctica con Almendro →</a>
 </section>
