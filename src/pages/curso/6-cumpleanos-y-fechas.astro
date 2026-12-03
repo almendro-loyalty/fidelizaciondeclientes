@@ -1,5 +1,6 @@
 ---
 import Leccion from '../../layouts/Leccion.astro';
+import BloqueGuia from '../../components/BloqueGuia.astro';
 ---
 <Leccion n={6}>
   <p>Tu programa de sellos (<a href="/curso/5-programa-de-sellos-paso-a-paso/">lección 5</a>) premia la costumbre: el cliente vuelve, junta sellos, gana. En esta lección sumamos otra razón para volver que no depende de juntar nada: <b>las fechas</b>. El cumpleaños de tu cliente, el aniversario de tu negocio, las fechas de tu temporada.</p>
@@ -85,4 +86,5 @@ import Leccion from '../../layouts/Leccion.astro';
       </table>
     </div>
   </Fragment>
+  <BloqueGuia slot="bloque" tema="tus fechas especiales" ruta="/curso/6-cumpleanos-y-fechas/" />
 </Leccion>

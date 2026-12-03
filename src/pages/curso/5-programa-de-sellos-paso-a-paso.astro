@@ -1,6 +1,7 @@
 ---
 import Leccion from '../../layouts/Leccion.astro';
 import { howToLd } from '../../data/site';
+import BloqueGuia from '../../components/BloqueGuia.astro';
 const pasos = [
   { name: 'Define tu meta', text: 'Escribe qué quieres lograr: que tus clientes frecuentes vengan más seguido o que los ocasionales se vuelvan frecuentes.' },
   { name: 'Elige cuántos sellos', text: 'Usa la frecuencia de la lección 3 para que el premio llegue en un tiempo razonable.' },
@@ -103,4 +104,5 @@ const pasos = [
     <p class="campo">Reglas (cuándo se sella, compra mínima, vencimiento, canje, tarjeta perdida):<span class="linea"></span><span class="linea"></span><span class="linea"></span></p>
     <p class="campo">Fecha de lanzamiento: ________ · Fecha de revisión: ________<span class="linea"></span></p>
   </Fragment>
+  <BloqueGuia slot="bloque" tema="tu programa de sellos" ruta="/curso/5-programa-de-sellos-paso-a-paso/" />
 </Leccion>

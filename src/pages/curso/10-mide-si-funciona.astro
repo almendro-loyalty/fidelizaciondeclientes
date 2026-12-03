@@ -1,6 +1,7 @@
 ---
 import Leccion from '../../layouts/Leccion.astro';
 import { howToLd } from '../../data/site';
+import BloqueGuia from '../../components/BloqueGuia.astro';
 const pasos = [
   { name: 'Anota tu punto de partida', text: 'Antes de lanzar, registra tu frecuencia típica, tu ticket promedio y cuántos clientes frecuentes tienes.' },
   { name: 'Cuenta tarjetas activas', text: 'Cada mes, cuenta cuántos clientes tienen al menos dos sellos.' },
@@ -101,4 +102,5 @@ const pasos = [
     </div>
     <p class="campo">Lo que voy a ajustar este mes:<span class="linea"></span></p>
   </Fragment>
+  <BloqueGuia slot="bloque" tema="la medición de tu programa" ruta="/curso/10-mide-si-funciona/" />
 </Leccion>

@@ -1,5 +1,6 @@
 ---
 import Leccion from '../../layouts/Leccion.astro';
+import BloqueGuia from '../../components/BloqueGuia.astro';
 ---
 <Leccion n={4}>
   <p>Llegamos a la parte que a todos les gusta: el premio. Pero ojo, aquí es donde más dueños se equivocan. Eligen un premio que les parece atractivo a ellos, no a su cliente, o uno tan caro que a los tres meses se arrepienten y lo quitan. Un premio que se quita deja al cliente peor que si nunca hubiera existido.</p>
@@ -81,4 +82,5 @@ import Leccion from '../../layouts/Leccion.astro';
     </div>
     <p class="campo">Mi frase: «Junta ____ sellos y te regalamos ____».<span class="linea"></span></p>
   </Fragment>
+  <BloqueGuia slot="bloque" tema="el premio que elegiste" ruta="/curso/4-el-premio-que-funciona/" />
 </Leccion>

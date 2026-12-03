@@ -1,6 +1,7 @@
 ---
 import Leccion from '../../layouts/Leccion.astro';
 import { howToLd } from '../../data/site';
+import BloqueGuia from '../../components/BloqueGuia.astro';
 const pasos = [
   { name: 'Elige a 10 clientes frecuentes', text: 'Toma de tu hoja de la lección 2 a diez clientes que reconoces bien.' },
   { name: 'Anota cada visita durante un mes', text: 'Cada vez que venga uno de ellos, apunta la fecha junto a su nombre.' },
@@ -88,4 +89,5 @@ const pasos = [
     <p class="campo">Mi cliente típico vuelve cada ____ días.<span class="linea"></span></p>
     <p class="campo">Le escribo si pasan más de ____ días sin venir.<span class="linea"></span></p>
   </Fragment>
+  <BloqueGuia slot="bloque" tema="lo que mediste sobre cada cuánto vuelve" ruta="/curso/3-cada-cuanto-vuelve/" />
 </Leccion>

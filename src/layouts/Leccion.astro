@@ -38,6 +38,7 @@ const migas = [
         <button type="button" class="btn btn-sec" data-imprimir>Imprimir esta hoja</button>
       </div>
     </section>
+    <slot name="bloque" />
     <nav class="sigue" aria-label="Lecciones">
       {prev ? <a href={leccionPath(prev)}><small>← Lección {prev.n}</small>{prev.corto}</a> : <a href="/curso/"><small>← El curso</small>Todas las lecciones</a>}
       {next ? <a class="sig" href={leccionPath(next)}><small>Lección {next.n} →</small>{next.corto}</a> : <a class="sig" href="/calculadora-valor-del-cliente/"><small>Extra →</small>Calcula cuánto vale tu cliente</a>}

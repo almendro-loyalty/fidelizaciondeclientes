@@ -1,5 +1,6 @@
 ---
 import Leccion from '../../layouts/Leccion.astro';
+import BloqueGuia from '../../components/BloqueGuia.astro';
 ---
 <Leccion n={9}>
   <p>Hasta ahora todo el curso ha sido sobre que tu cliente vuelva. En esta lección damos un paso más: que tu cliente fiel <b>traiga a otros</b>. Un cliente contento que habla bien de ti, en persona o en una reseña, hace por tu negocio algo que ningún anuncio logra: le da confianza a quien todavía no te conoce.</p>
@@ -77,4 +78,5 @@ import Leccion from '../../layouts/Leccion.astro';
     <p class="campo">Algo que mis clientes podrían contar de mi negocio:<span class="linea"></span></p>
     <p class="campo">Reseñas este mes: ____ · Clientes que llegaron recomendados: ____<span class="linea"></span></p>
   </Fragment>
+  <BloqueGuia slot="bloque" tema="el boca a boca" ruta="/curso/9-resenas-y-boca-a-boca/" />
 </Leccion>

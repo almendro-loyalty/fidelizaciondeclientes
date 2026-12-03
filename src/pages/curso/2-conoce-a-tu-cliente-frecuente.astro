@@ -1,5 +1,6 @@
 ---
 import Leccion from '../../layouts/Leccion.astro';
+import BloqueGuia from '../../components/BloqueGuia.astro';
 ---
 <Leccion n={2}>
   <p>En la <a href="/curso/1-que-es-fidelizar/">lección 1</a> vimos que fidelizar es lograr que el cliente vuelva. Antes de pensar en premios o tarjetas, hay que contestar una pregunta que parece fácil y casi nadie contesta bien: <b>¿quién es tu cliente frecuente?</b></p>
@@ -97,4 +98,5 @@ import Leccion from '../../layouts/Leccion.astro';
     <p class="campo">Lo que compran casi todos:<span class="linea"></span></p>
     <p class="campo">La razón que más se repite para volver:<span class="linea"></span></p>
   </Fragment>
+  <BloqueGuia slot="bloque" tema="lo que ya sabes de tu cliente frecuente" ruta="/curso/2-conoce-a-tu-cliente-frecuente/" />
 </Leccion>

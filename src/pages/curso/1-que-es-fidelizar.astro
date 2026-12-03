@@ -1,5 +1,6 @@
 ---
 import Leccion from '../../layouts/Leccion.astro';
+import BloqueGuia from '../../components/BloqueGuia.astro';
 ---
 <Leccion n={1}>
   <p>Empecemos por lo básico, sin palabras raras. Fidelizar a un cliente es lograr que vuelva. Que el señor que hoy te compró pan regrese mañana, y pasado, y que cuando alguien le pregunte dónde comprar pan diga tu nombre. Eso es todo. Lo demás, las tarjetas, los premios, los mensajes, son herramientas para lograrlo.</p>
@@ -73,4 +74,5 @@ import Leccion from '../../layouts/Leccion.astro';
     <p class="campo">Valor de un cliente que vuelve:<span class="linea"></span></p>
     <p class="campo">Tres cosas que ya hago para que vuelvan:<span class="linea"></span><span class="linea"></span><span class="linea"></span></p>
   </Fragment>
+  <BloqueGuia slot="bloque" tema="la idea de fidelizar" ruta="/curso/1-que-es-fidelizar/" />
 </Leccion>

@@ -1,5 +1,6 @@
 ---
 import Leccion from '../../layouts/Leccion.astro';
+import BloqueGuia from '../../components/BloqueGuia.astro';
 ---
 <Leccion n={8}>
   <p>Tu cliente te quiere, pero tiene mil cosas en la cabeza. A veces no vuelve porque se le olvidó, porque cambió de ruta o porque una semana se le juntó todo. Un mensaje a tiempo lo puede traer de vuelta. Un mensaje a destiempo, o demasiados mensajes, lo pueden alejar del todo.</p>
@@ -82,4 +83,5 @@ import Leccion from '../../layouts/Leccion.astro';
     <p class="campo">Te extrañamos (a los ____ días sin venir):<span class="linea"></span></p>
     <p class="campo">Cumpleaños:<span class="linea"></span></p>
   </Fragment>
+  <BloqueGuia slot="bloque" tema="los mensajes que escribiste" ruta="/curso/8-mensajes-que-hacen-volver/" />
 </Leccion>
